@@ -10,3 +10,6 @@
 *.[pP][pP][tT]
 *.[pP][pP][tT][xX]
 ~$*
+# Lecture 4: TIFF outputs stay local.
+Lec_4/**/*.[tT][iI][fF]
+Lec_4/**/*.[tT][iI][fF][fF]
